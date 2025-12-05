@@ -1,0 +1,9 @@
+pydantic[email]
+fastapi
+uvicorn
+python-jose
+passlib
+bcrypt
+pymongo
+email-validator
+
